@@ -16,11 +16,12 @@ whitespace, and refuses to write otherwise.
 
 ## Why this line
 
-Low Power Mode honesty: the phone-native framing plus the
-3%/97% split, ending on the ex-texts sting. It won three
-independent shuffled scorings (23/23/23 of 25, ranks 1/1/1)
-against five other mechanism families plus saturated
-charger-romance rivals.
+Verification-code hostage: blind round 1 measured the v1
+Low Power Mode honesty line at 2348/2757 (14.8th percentile),
+so the mechanism family changed to a concrete scene — the
+dying phone holds the one code its owner needs right now.
+It beat v1 in three independent shuffled scorings
+(20/25/21 vs 17/18/18 of 25).
 
 ## Run it
 

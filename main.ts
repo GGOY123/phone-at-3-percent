@@ -5,17 +5,18 @@
 // English sentence spoken by a phone at 3% dying; (2) real laugh
 // or sharp smile with a surprise twist; (3) original fresh take;
 // (4) lands instantly; (5) sounds like a phone at 3%, not crammed.
-// Mechanism: Low Power Mode honesty — the phone-native framing
-// plus the 3%/97% split, ending on the ex-texts sting. It won
-// three independent shuffled scorings (23/23/23 of 25, ranks
-// 1/1/1) against five other mechanism families plus saturated
-// charger-romance rivals. "Low Power Mode" is the actual term
-// the phone itself uses, so the voice is the device's own.
+// Mechanism (v2): verification-code hostage. Blind round 1
+// measured the v1 Low Power Mode honesty line at 2348/2757
+// (14.8th percentile, win rate ~39.3%), so the mechanism family
+// changed to a concrete scene: the dying phone holds the one
+// code the owner needs right now. It beat v1 in three
+// independent shuffled scorings (20/25/21 vs 17/18/18 of 25),
+// with >=1 criterion separation on laugh/twist and originality.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Low Power Mode is on, so here's my honest 3%: your ex's " +
-  "texts were never worth the other 97% of me.";
+  "At 3% I'm holding your bank's verification code hostage, " +
+  "so it's charger first and questions later.";
 
 const GATE_MIN_CHARS = 1;
 const GATE_MAX_CHARS = 140;
